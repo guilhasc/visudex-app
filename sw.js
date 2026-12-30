@@ -1,5 +1,5 @@
-const VERSAO="0c5e6985e826";
-const ARQUIVOS=["./","./assets/ceu-Bh_YpXup.webp","./assets/confiante-BH73GFsr.webp","./assets/feliz-BURT8Fh_.webp","./assets/index-GGvj9Ptv.css","./assets/index-xYwq9Mie.js","./assets/pensa-PyM9T-Ap.webp","./assets/rubik-latin-400-normal-BIoZfF3N.woff2","./assets/rubik-latin-700-normal-DOyuzJTX.woff2","./assets/shrikhand-latin-400-normal-Cigj4J3y.woff2","./assets/surpresa-szUtsyeQ.webp","./assets/timida-B1ux5E1j.webp","./icone-192.png","./icone-512.png","./icone-mascara.png","./manifest.webmanifest"];
+const VERSAO="59ee8cf56f9b";
+const ARQUIVOS=["./","./assets/ceu-Bh_YpXup.webp","./assets/confiante-BH73GFsr.webp","./assets/feliz-BURT8Fh_.webp","./assets/index-CIOwvfZC.css","./assets/index-bjXJJ9BL.js","./assets/pensa-PyM9T-Ap.webp","./assets/rubik-latin-400-normal-BIoZfF3N.woff2","./assets/rubik-latin-700-normal-DOyuzJTX.woff2","./assets/shrikhand-latin-400-normal-Cigj4J3y.woff2","./assets/surpresa-szUtsyeQ.webp","./assets/timida-B1ux5E1j.webp","./icone-192.png","./icone-512.png","./icone-mascara.png","./manifest.webmanifest"];
 // Faz o app abrir sem rede. VERSAO e ARQUIVOS são preenchidos no build (vite.config.js).
 const CACHE = 'visudex-' + VERSAO;
 
